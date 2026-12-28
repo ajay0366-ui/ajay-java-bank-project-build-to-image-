@@ -1,1 +1,0 @@
-# ajay-java-bank-project-build-to-image-
